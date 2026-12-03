@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-server/
+.env
+.env.*
+*.mp4
+*.log
+.devvit/
+.playwright-cli/
+scratch/
